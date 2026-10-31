@@ -1,0 +1,14 @@
+/* Keep the approved family-album artwork intact; show its emblem beside live type. */
+.album-brand{display:inline-flex;align-items:center;gap:11px;flex-shrink:0;color:#594f44}
+.album-mark{display:block;position:relative;overflow:hidden;width:66px;aspect-ratio:550/430;flex-shrink:0}
+.album-mark img{display:block;width:100%;height:100%;object-fit:contain}
+.brand .album-mark{margin:0}
+.brand .brand-copy{display:block;margin:0;font:inherit;letter-spacing:normal}
+.brand-copy strong,.footer-brand strong{font-family:'Sinistre',Georgia,serif;font-size:27px;line-height:1.1;font-weight:400;white-space:nowrap}
+.brand .brand-copy>span{font:7px Arial,sans-serif;letter-spacing:1.4px;margin-top:7px}
+footer .album-brand{gap:7px;max-width:100%;line-height:1}
+footer .album-mark{width:43px}
+.footer-brand strong{font-size:21px}
+@media(max-width:1050px){header .album-mark{width:53px}.brand-copy strong{font-size:23px}.album-brand{gap:8px}}
+@media(max-width:700px){header .album-mark{width:54px}.brand-copy strong{font-size:25px}.brand .brand-copy>span{font-size:6px;letter-spacing:1.1px}footer .album-brand{flex-direction:column;align-items:flex-start;gap:8px}footer .album-mark{width:52px}}
+@media(max-width:360px){header .album-mark{width:44px}.brand-copy strong{font-size:22px}}
