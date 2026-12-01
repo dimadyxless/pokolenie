@@ -20,6 +20,8 @@ assert first==hashes(root/'docs') and source==hashes(root/'dist'),'Build is not 
 html=(root/'dist/index.html').read_text(encoding='utf-8');p=Page();p.feed(html)
 assert sum(t=='h1' for t,a in p.tags)==1
 assert [a['href'] for t,a in p.tags if t=='link' and a.get('rel')=='canonical']==['https://pro-pokolenie.com/']
+assert not any(t=='form' for t,a in p.tags), 'Local preference selector must not generate form goals'
+assert any(a.get('id')=='stay-form' and a.get('role')=='group' for t,a in p.tags)
 assert len(p.json)==1 and len(json.loads(p.json[0])['@graph'])==3
 ids={a['id'] for t,a in p.tags if 'id' in a}
 for t,a in p.tags:
@@ -39,11 +41,13 @@ if '--live' in sys.argv:
         try:return op.open(u,timeout=20)
         except urllib.error.HTTPError as e:return e
     base='https://pro-pokolenie.com/'
-    for path in ['index.html','index','index/','INDEX.HTML']:
+    for path in ['index.html','index','index/','INDEX.HTML','//']:
         r=get(base+path);assert r.status==301 and r.headers['Location']==base
     for host in ['www.pro-pokolenie.com','xn----jtbaligpdbbgck.xn--p1ai','www.xn----jtbaligpdbbgck.xn--p1ai']:
         for protocol in ['http','https']:
             r=get(protocol+'://'+host+'/');assert r.status==301 and r.headers['Location']==base
+    for path in ['404.html','google074af20ceaef0a2c.html','yandex_0ba02dbc3b8caf75.html']:
+        r=get(base+path);assert r.status==200 and r.headers.get('X-Robots-Tag')=='noindex'
     assert get(base+'missing-seo-check-20261201').status==404
     for path in ['.env','.htaccess','pokolenie-netangels.zip']:
         assert get(base+path).status in [403,404]

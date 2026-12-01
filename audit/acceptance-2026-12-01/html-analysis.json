@@ -1,0 +1,135 @@
+{
+  "title": [
+    "Пансионат «Поколение»: проживание и уход за пожилыми"
+  ],
+  "description": [
+    "Новый пансионат «Поколение» с опытной командой. Проживание и повседневный уход за пожилыми людьми. Медицинские услуги не оказываются."
+  ],
+  "h1": [
+    "Пансионат «Поколение»."
+  ],
+  "canonical": [
+    "https://pro-pokolenie.com/"
+  ],
+  "robots": [
+    "index,follow,max-image-preview:large"
+  ],
+  "lang": "ru",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://pro-pokolenie.com/#organization",
+          "name": "Поколение",
+          "url": "https://pro-pokolenie.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://pro-pokolenie.com/assets/logo-album-transparent.png"
+          },
+          "description": "Пансионат с проживанием и повседневным уходом за пожилыми людьми. Медицинские услуги не оказываются."
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://pro-pokolenie.com/#website",
+          "url": "https://pro-pokolenie.com/",
+          "name": "Поколение",
+          "inLanguage": "ru",
+          "publisher": {
+            "@id": "https://pro-pokolenie.com/#organization"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://pro-pokolenie.com/#webpage",
+          "url": "https://pro-pokolenie.com/",
+          "name": "Пансионат «Поколение»: проживание и уход за пожилыми",
+          "description": "Новый пансионат «Поколение» с опытной командой. Проживание и повседневный уход за пожилыми людьми. Медицинские услуги не оказываются.",
+          "inLanguage": "ru",
+          "isPartOf": {
+            "@id": "https://pro-pokolenie.com/#website"
+          },
+          "about": {
+            "@id": "https://pro-pokolenie.com/#organization"
+          }
+        }
+      ]
+    }
+  ],
+  "links": [
+    "#about",
+    "#careers",
+    "#life",
+    "#faq",
+    "#home",
+    "#stay",
+    "#about",
+    "#services",
+    "#services",
+    "#about",
+    "#services",
+    "#life",
+    "#careers",
+    "#faq",
+    "#stay",
+    "#home",
+    "https://yandex.ru/legal/confidential/"
+  ],
+  "bad_anchors": [],
+  "forms": [],
+  "old_brand_matches": [
+    "почтения"
+  ],
+  "snippet_limits": false,
+  "images": [
+    {
+      "src": "assets/logo-album-320.webp",
+      "alt": "",
+      "width": "1422",
+      "height": "1106",
+      "loading": null,
+      "fetchpriority": null
+    },
+    {
+      "src": "assets/hero-ru-1200.webp",
+      "alt": "Иллюстрация: пожилая пара танцует вместе",
+      "width": "1536",
+      "height": "1024",
+      "loading": "eager",
+      "fetchpriority": "high"
+    },
+    {
+      "src": "assets/care-ru-1200.webp",
+      "alt": "Иллюстрация: женщина беседует с пожилой женщиной за чаем",
+      "width": "1536",
+      "height": "1024",
+      "loading": "lazy",
+      "fetchpriority": null
+    },
+    {
+      "src": "assets/support-ru-1200.webp",
+      "alt": "Иллюстрация: помощь пожилой женщине при ходьбе",
+      "width": "1536",
+      "height": "1024",
+      "loading": "lazy",
+      "fetchpriority": null
+    },
+    {
+      "src": "assets/life-ru-1200.webp",
+      "alt": "Иллюстрация: пожилая пара отдыхает у окна",
+      "width": "1536",
+      "height": "1024",
+      "loading": "lazy",
+      "fetchpriority": null
+    },
+    {
+      "src": "assets/logo-album-320.webp",
+      "alt": "",
+      "width": "1422",
+      "height": "1106",
+      "loading": null,
+      "fetchpriority": null
+    }
+  ]
+}

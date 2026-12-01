@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Search access is enabled. Training policy is unchanged (allowed).
+Sitemap: https://pro-pokolenie.com/sitemap.xml

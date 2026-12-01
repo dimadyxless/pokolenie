@@ -1,0 +1,72 @@
+[
+  {
+    "url": "https://pro-pokolenie.com/404.html",
+    "status": 200,
+    "matches_source": true,
+    "sha256": "641770b61ebdfd7919992da8894c9b0bf2e4dee980261829cf1dfa76e49f71a2",
+    "old_brand_matches": []
+  },
+  {
+    "url": "https://pro-pokolenie.com/analytics.js",
+    "status": 200,
+    "matches_source": true,
+    "sha256": "bc902d749acbe6765a42720d19c1bf8b57ed2cac28a2e0c72da39be72c7fd6aa",
+    "old_brand_matches": []
+  },
+  {
+    "url": "https://pro-pokolenie.com/app.js",
+    "status": 200,
+    "matches_source": true,
+    "sha256": "4a5d72a0e8c23d652430fc9f63f2e318c203e48f35ac2f04aca701d3754b0a2b",
+    "old_brand_matches": []
+  },
+  {
+    "url": "https://pro-pokolenie.com/brand.css",
+    "status": 200,
+    "matches_source": true,
+    "sha256": "57a5dba8fb8649b988d42f80a6c3090f608d3cde463b36177e2dfd7ce888d176",
+    "old_brand_matches": []
+  },
+  {
+    "url": "https://pro-pokolenie.com/google074af20ceaef0a2c.html",
+    "status": 200,
+    "matches_source": true,
+    "sha256": "ff9ed514d386a0ec0c099bb423eaa3f0ab6e1bf5bfbbaedb798ed3de6fc59dd6",
+    "old_brand_matches": []
+  },
+  {
+    "url": "https://pro-pokolenie.com/",
+    "status": 200,
+    "matches_source": true,
+    "sha256": "d497bef64c2a2db294e688cf385c99401e7229b796867424d9c8eedf395bc88a",
+    "old_brand_matches": []
+  },
+  {
+    "url": "https://pro-pokolenie.com/robots.txt",
+    "status": 200,
+    "matches_source": true,
+    "sha256": "0d1958a2838d3f8b7716eefc421b25fed15659c3cb3f8657d4e100a334f2dd8e",
+    "old_brand_matches": []
+  },
+  {
+    "url": "https://pro-pokolenie.com/sitemap.xml",
+    "status": 200,
+    "matches_source": true,
+    "sha256": "b73733abdb850cad9ecb654b7f07999b3e3af67a1abe0f8f2bc6d4c6c394e8e0",
+    "old_brand_matches": []
+  },
+  {
+    "url": "https://pro-pokolenie.com/style.css",
+    "status": 200,
+    "matches_source": true,
+    "sha256": "cad2f843292f3840a08747456d52856f79bf35c009bd7f955d8855d6b8e2431f",
+    "old_brand_matches": []
+  },
+  {
+    "url": "https://pro-pokolenie.com/yandex_0ba02dbc3b8caf75.html",
+    "status": 200,
+    "matches_source": true,
+    "sha256": "0f4fc775ece3521d7cfe1220c3491dd46aebcb20691af1ec9e33efb0ac395337",
+    "old_brand_matches": []
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://pro-pokolenie.com///",
+    "status": 301,
+    "location": "https://pro-pokolenie.com/",
+    "x-robots-tag": null
+  },
+  {
+    "url": "https://pro-pokolenie.com////?utm_source=acceptance",
+    "status": 301,
+    "location": "https://pro-pokolenie.com/?utm_source=acceptance",
+    "x-robots-tag": null
+  },
+  {
+    "url": "https://pro-pokolenie.com///missing-check",
+    "status": 301,
+    "location": "https://pro-pokolenie.com/missing-check",
+    "x-robots-tag": null
+  },
+  {
+    "url": "https://pro-pokolenie.com/google074af20ceaef0a2c.html",
+    "status": 200,
+    "location": null,
+    "x-robots-tag": "noindex"
+  },
+  {
+    "url": "https://pro-pokolenie.com/yandex_0ba02dbc3b8caf75.html",
+    "status": 200,
+    "location": null,
+    "x-robots-tag": "noindex"
+  },
+  {
+    "url": "https://pro-pokolenie.com/404.html",
+    "status": 200,
+    "location": null,
+    "x-robots-tag": "noindex"
+  },
+  {
+    "url": "https://pro-pokolenie.com/",
+    "status": 200,
+    "location": null,
+    "x-robots-tag": null
+  }
+]

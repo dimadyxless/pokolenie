@@ -1,0 +1,254 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "scrollWidth": 305,
+      "images": [
+        {
+          "src": "https://pro-pokolenie.com/assets/logo-album-transparent.png",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/hero-ru-1200.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/care-ru-1200.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/support-ru-1200.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/life-ru-1200.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/logo-album-transparent.png",
+          "loaded": true
+        }
+      ],
+      "font": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 375,
+      "images": [
+        {
+          "src": "https://pro-pokolenie.com/assets/logo-album-transparent.png",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/hero-ru-640.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/care-ru-640.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/support-ru-640.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/life-ru-640.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/logo-album-transparent.png",
+          "loaded": true
+        }
+      ],
+      "font": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 758,
+      "images": [
+        {
+          "src": "https://pro-pokolenie.com/assets/logo-album-transparent.png",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/hero-ru-640.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/care-ru-640.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/support-ru-640.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/life-ru-640.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/logo-album-transparent.png",
+          "loaded": true
+        }
+      ],
+      "font": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1425,
+      "images": [
+        {
+          "src": "https://pro-pokolenie.com/assets/logo-album-transparent.png",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/hero-ru-1200.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/care-ru-640.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/support-ru-640.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/life-ru-640.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://pro-pokolenie.com/assets/logo-album-transparent.png",
+          "loaded": true
+        }
+      ],
+      "font": true
+    }
+  ],
+  "menu": "true",
+  "closed": "false",
+  "blank": "×\nПАНСИОНАТ «ПОКОЛЕНИЕ»\nПознакомимся без спешки\n\nВо время знакомства можно обсудить условия проживания, необходимую помощь и привычки вашего близкого.\n\nЗапись станет доступна после добавления подтверждённых контактов пансионата. Сейчас заявка не отправляется.\n\nПОНЯТНО",
+  "selected": "×\nПАНСИОНАТ «ПОКОЛЕНИЕ»\nПознакомимся без спешки\n\nВы выбрали: постоянное проживание.\n\nВо время знакомства можно обсудить условия проживания, необходимую помощь и привычки вашего близкого.\n\nЗапись станет доступна после добавления подтверждённых контактов пансионата. Сейчас заявка не отправляется.\n\nПОНЯТНО",
+  "copies": 1,
+  "timing": {
+    "navigation": [
+      {
+        "ttfb": 97,
+        "dom": 231.69999998807907,
+        "load": 663.4000000059605
+      }
+    ],
+    "resources": [
+      {
+        "name": "https://pro-pokolenie.com/style.css",
+        "duration": 44.20000001788139,
+        "bytes": 0
+      },
+      {
+        "name": "https://pro-pokolenie.com/brand.css",
+        "duration": 47.099999994039536,
+        "bytes": 0
+      },
+      {
+        "name": "https://pro-pokolenie.com/analytics.js",
+        "duration": 51.599999994039536,
+        "bytes": 0
+      },
+      {
+        "name": "https://pro-pokolenie.com/assets/logo-album-transparent.png",
+        "duration": 88.90000000596046,
+        "bytes": 0
+      },
+      {
+        "name": "https://pro-pokolenie.com/assets/hero-ru-1200.webp",
+        "duration": 52.19999998807907,
+        "bytes": 0
+      },
+      {
+        "name": "https://pro-pokolenie.com/app.js",
+        "duration": 50.900000005960464,
+        "bytes": 0
+      },
+      {
+        "name": "https://mc.yandex.ru/metrika/tag.js",
+        "duration": 9.900000005960464,
+        "bytes": 0
+      },
+      {
+        "name": "https://pro-pokolenie.com/assets/care-ru-1200.webp",
+        "duration": 14.5,
+        "bytes": 0
+      },
+      {
+        "name": "https://cdn.jsdelivr.net/gh/collletttivo/sinistre@fbf85f1/fonts/Sinistre-Regular.ttf",
+        "duration": 16.400000005960464,
+        "bytes": 0
+      },
+      {
+        "name": "https://pro-pokolenie.com/assets/support-ru-1200.webp",
+        "duration": 73.90000000596046,
+        "bytes": 105148
+      },
+      {
+        "name": "https://pro-pokolenie.com/assets/life-ru-1200.webp",
+        "duration": 639.5,
+        "bytes": 135790
+      },
+      {
+        "name": "https://mc.yandex.ru/watch/114810770",
+        "duration": 739.2999999821186,
+        "bytes": 0
+      },
+      {
+        "name": "https://mc.yandex.ru/metrika/tag_phono.js",
+        "duration": 7.699999988079071,
+        "bytes": 0
+      },
+      {
+        "name": "https://mc.yandex.ru/metrika/match.html",
+        "duration": 22.5,
+        "bytes": 0
+      },
+      {
+        "name": "https://mc.yandex.ru/watch/114810770",
+        "duration": 42.29999998211861,
+        "bytes": 0
+      },
+      {
+        "name": "https://pro-pokolenie.com/assets/hero-ru-640.webp",
+        "duration": 18.5,
+        "bytes": 0
+      },
+      {
+        "name": "https://pro-pokolenie.com/assets/care-ru-640.webp",
+        "duration": 23.700000017881393,
+        "bytes": 0
+      },
+      {
+        "name": "https://pro-pokolenie.com/assets/life-ru-640.webp",
+        "duration": 22.69999998807907,
+        "bytes": 0
+      },
+      {
+        "name": "https://pro-pokolenie.com/assets/support-ru-640.webp",
+        "duration": 25.299999982118607,
+        "bytes": 0
+      },
+      {
+        "name": "https://pro-pokolenie.com/assets/hero-ru-1200.webp",
+        "duration": 3.7000000178813934,
+        "bytes": 0
+      },
+      {
+        "name": "https://mc.yandex.ru/watch/114810770/1",
+        "duration": 42.80000001192093,
+        "bytes": 0
+      },
+      {
+        "name": "https://mc.yandex.ru/watch/114810770/1",
+        "duration": 53.79999998211861,
+        "bytes": 0
+      }
+    ]
+  }
+}

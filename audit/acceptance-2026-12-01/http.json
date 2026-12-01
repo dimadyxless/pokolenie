@@ -1,0 +1,978 @@
+[
+  {
+    "url": "https://pro-pokolenie.com/",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "19672",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:05 GMT",
+      "ETag": "\"4cd8-6619661495cfc\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "d497bef64c2a2db294e688cf385c99401e7229b796867424d9c8eedf395bc88a",
+    "bytes": 19672
+  },
+  {
+    "url": "https://pro-pokolenie.com/robots.txt",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/plain; charset=utf8",
+      "Content-Length": "144",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:04 GMT",
+      "ETag": "\"90-66195a020000f\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "0d1958a2838d3f8b7716eefc421b25fed15659c3cb3f8657d4e100a334f2dd8e",
+    "bytes": 144
+  },
+  {
+    "url": "https://pro-pokolenie.com/sitemap.xml",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "application/xml",
+      "Content-Length": "188",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:04 GMT",
+      "ETag": "\"bc-66195a02007e0\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "b73733abdb850cad9ecb654b7f07999b3e3af67a1abe0f8f2bc6d4c6c394e8e0",
+    "bytes": 188
+  },
+  {
+    "url": "https://pro-pokolenie.com/404.html",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "649",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "X-Robots-Tag": "noindex",
+      "Last-Modified": "Tue, 01 Dec 2026 17:13:03 GMT",
+      "ETag": "\"289-66195a39a8e8d\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "641770b61ebdfd7919992da8894c9b0bf2e4dee980261829cf1dfa76e49f71a2",
+    "bytes": 649
+  },
+  {
+    "url": "https://pro-pokolenie.com/missing-acceptance-20261201",
+    "ua": "Acceptance audit",
+    "status": 404,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "649",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "X-Robots-Tag": "noindex",
+      "Last-Modified": "Tue, 01 Dec 2026 17:13:03 GMT",
+      "ETag": "\"289-66195a39a8e8d\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "641770b61ebdfd7919992da8894c9b0bf2e4dee980261829cf1dfa76e49f71a2",
+    "bytes": 649
+  },
+  {
+    "url": "https://pro-pokolenie.com/index",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Content-Length": "372",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "2cb60ded75f312528ff402d41a28c82e8a2c97f3e8a1afec2ae35fce8facf528",
+    "bytes": 372
+  },
+  {
+    "url": "https://pro-pokolenie.com/index/",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Content-Length": "372",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "2cb60ded75f312528ff402d41a28c82e8a2c97f3e8a1afec2ae35fce8facf528",
+    "bytes": 372
+  },
+  {
+    "url": "https://pro-pokolenie.com/index.html",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Content-Length": "372",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "2cb60ded75f312528ff402d41a28c82e8a2c97f3e8a1afec2ae35fce8facf528",
+    "bytes": 372
+  },
+  {
+    "url": "https://pro-pokolenie.com/INDEX.HTML",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Content-Length": "372",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "2cb60ded75f312528ff402d41a28c82e8a2c97f3e8a1afec2ae35fce8facf528",
+    "bytes": 372
+  },
+  {
+    "url": "https://pro-pokolenie.com/?utm_source=acceptance",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "19672",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:05 GMT",
+      "ETag": "\"4cd8-6619661495cfc\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "d497bef64c2a2db294e688cf385c99401e7229b796867424d9c8eedf395bc88a",
+    "bytes": 19672
+  },
+  {
+    "url": "https://pro-pokolenie.com/?foo=bar",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "19672",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:05 GMT",
+      "ETag": "\"4cd8-6619661495cfc\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "d497bef64c2a2db294e688cf385c99401e7229b796867424d9c8eedf395bc88a",
+    "bytes": 19672
+  },
+  {
+    "url": "https://pro-pokolenie.com///",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Content-Length": "372",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "2cb60ded75f312528ff402d41a28c82e8a2c97f3e8a1afec2ae35fce8facf528",
+    "bytes": 372
+  },
+  {
+    "url": "https://pro-pokolenie.com/assets/",
+    "ua": "Acceptance audit",
+    "status": 403,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Content-Length": "337",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff"
+    },
+    "sha256": "b58578e2620705ca086c447689a62d6791b4d84e008d6db0c8185621dd0f0fad",
+    "bytes": 337
+  },
+  {
+    "url": "https://pro-pokolenie.com/.env",
+    "ua": "Acceptance audit",
+    "status": 403,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Content-Length": "337",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff"
+    },
+    "sha256": "b58578e2620705ca086c447689a62d6791b4d84e008d6db0c8185621dd0f0fad",
+    "bytes": 337
+  },
+  {
+    "url": "https://pro-pokolenie.com/.htaccess",
+    "ua": "Acceptance audit",
+    "status": 403,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Content-Length": "337",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff"
+    },
+    "sha256": "b58578e2620705ca086c447689a62d6791b4d84e008d6db0c8185621dd0f0fad",
+    "bytes": 337
+  },
+  {
+    "url": "https://pro-pokolenie.com/pokolenie-netangels.zip",
+    "ua": "Acceptance audit",
+    "status": 403,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Content-Length": "337",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff"
+    },
+    "sha256": "b58578e2620705ca086c447689a62d6791b4d84e008d6db0c8185621dd0f0fad",
+    "bytes": 337
+  },
+  {
+    "url": "https://pro-pokolenie.com/google074af20ceaef0a2c.html",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "53",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "X-Robots-Tag": "noindex",
+      "Last-Modified": "Tue, 01 Dec 2026 17:27:34 GMT",
+      "ETag": "\"35-66195d78a69da\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "ff9ed514d386a0ec0c099bb423eaa3f0ab6e1bf5bfbbaedb798ed3de6fc59dd6",
+    "bytes": 53
+  },
+  {
+    "url": "https://pro-pokolenie.com/yandex_0ba02dbc3b8caf75.html",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "161",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "X-Robots-Tag": "noindex",
+      "Last-Modified": "Tue, 01 Dec 2026 17:30:22 GMT",
+      "ETag": "\"a1-66195e190e7ea\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "0f4fc775ece3521d7cfe1220c3491dd46aebcb20691af1ec9e33efb0ac395337",
+    "bytes": 161
+  },
+  {
+    "url": "https://dimadyxless.github.io/pokolenie/",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Connection": "close",
+      "Content-Length": "19537",
+      "Server": "GitHub.com",
+      "Content-Type": "text/html; charset=utf-8",
+      "Last-Modified": "Tue, 01 Dec 2026 17:53:59 GMT",
+      "Access-Control-Allow-Origin": "*",
+      "Strict-Transport-Security": "max-age=31556952",
+      "ETag": "\"6b0f09b7-4c51\"",
+      "expires": "Tue, 01 Dec 2026 18:14:25 GMT",
+      "Cache-Control": "max-age=600",
+      "x-proxy-cache": "MISS",
+      "X-GitHub-Request-Id": "18CC:1189FF:34C44A:34E99E:6B0F0C28",
+      "x-github-edge-region": "fra",
+      "Accept-Ranges": "bytes",
+      "Age": "469",
+      "Date": "Tue, 01 Dec 2026 18:12:14 GMT",
+      "Via": "1.1 varnish",
+      "X-Served-By": "cache-fra-eddf8230073-FRA",
+      "X-Cache": "HIT",
+      "X-Cache-Hits": "0",
+      "X-Timer": "S1796148734.197486,VS0,VE3",
+      "Vary": "Accept-Encoding",
+      "X-Fastly-Request-ID": "146e248ecfd3b569063d0117e916c9f95e1dce2c"
+    },
+    "sha256": "b3c8e86d381186c7696e2fc0b20c3d836bbb30f0d4867ccea6a508a2ca3e2dd4",
+    "bytes": 19537
+  },
+  {
+    "url": "http://pro-pokolenie.com/",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "162",
+      "Connection": "close",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+    "bytes": 162
+  },
+  {
+    "url": "https://pro-pokolenie.com/",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:13 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "19672",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:05 GMT",
+      "ETag": "\"4cd8-6619661495cfc\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "d497bef64c2a2db294e688cf385c99401e7229b796867424d9c8eedf395bc88a",
+    "bytes": 19672
+  },
+  {
+    "url": "http://www.pro-pokolenie.com/",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:14 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "162",
+      "Connection": "close",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+    "bytes": 162
+  },
+  {
+    "url": "https://www.pro-pokolenie.com/",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:14 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "162",
+      "Connection": "close",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+    "bytes": 162
+  },
+  {
+    "url": "http://xn----jtbaligpdbbgck.xn--p1ai/",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:14 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "162",
+      "Connection": "close",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+    "bytes": 162
+  },
+  {
+    "url": "https://xn----jtbaligpdbbgck.xn--p1ai/",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:14 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "162",
+      "Connection": "close",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+    "bytes": 162
+  },
+  {
+    "url": "http://www.xn----jtbaligpdbbgck.xn--p1ai/",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:14 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "162",
+      "Connection": "close",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+    "bytes": 162
+  },
+  {
+    "url": "https://www.xn----jtbaligpdbbgck.xn--p1ai/",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:14 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "162",
+      "Connection": "close",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+    "bytes": 162
+  },
+  {
+    "url": "http://pro-pokolenie.ru/",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:14 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "162",
+      "Connection": "close",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+    "bytes": 162
+  },
+  {
+    "url": "https://pro-pokolenie.ru/",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:14 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "162",
+      "Connection": "close",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+    "bytes": 162
+  },
+  {
+    "url": "http://www.pro-pokolenie.ru/",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:14 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "162",
+      "Connection": "close",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+    "bytes": 162
+  },
+  {
+    "url": "https://www.pro-pokolenie.ru/",
+    "ua": "Acceptance audit",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:14 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "162",
+      "Connection": "close",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+    "bytes": 162
+  },
+  {
+    "url": "https://pro-pokolenie.com/",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "19672",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:05 GMT",
+      "ETag": "\"4cd8-6619661495cfc\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "d497bef64c2a2db294e688cf385c99401e7229b796867424d9c8eedf395bc88a",
+    "bytes": 19672
+  },
+  {
+    "url": "https://pro-pokolenie.com/analytics.js?v=20261201",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "text/javascript",
+      "Content-Length": "666",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:44:54 GMT",
+      "ETag": "\"29a-66196158b1049\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "sha256": "bc902d749acbe6765a42720d19c1bf8b57ed2cac28a2e0c72da39be72c7fd6aa",
+    "bytes": 666
+  },
+  {
+    "url": "https://pro-pokolenie.com/app.js?v=20261201-acceptance",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "text/javascript",
+      "Content-Length": "2259",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:03:46 GMT",
+      "ETag": "\"8d3-6619658ffe49f\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "sha256": "4a5d72a0e8c23d652430fc9f63f2e318c203e48f35ac2f04aca701d3754b0a2b",
+    "bytes": 2259
+  },
+  {
+    "url": "https://pro-pokolenie.com/assets/care-ru-1200.webp",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "image/webp",
+      "Content-Length": "123144",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:02 GMT",
+      "ETag": "\"1e108-661959ff657ca\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "sha256": "a5570580745ca777effe93d86a9b425ec3f0e7b5a6de4d9ffef2bbbdc63c4ff6",
+    "bytes": 123144
+  },
+  {
+    "url": "https://pro-pokolenie.com/assets/care-ru-640.webp",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "image/webp",
+      "Content-Length": "51716",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:01 GMT",
+      "ETag": "\"ca04-661959fec41be\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "sha256": "81a2b5b5df2f79d513684fa21579510212d97373f33fb3efe118384711761b8c",
+    "bytes": 51716
+  },
+  {
+    "url": "https://pro-pokolenie.com/assets/hero-ru-1200.webp",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "image/webp",
+      "Content-Length": "89784",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:01 GMT",
+      "ETag": "\"15eb8-661959fe82704\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "sha256": "d4a7ba05b56510f3925cdb6f4417b3e523f6248cc24e9b49af05f18c00b8adb0",
+    "bytes": 89784
+  },
+  {
+    "url": "https://pro-pokolenie.com/assets/hero-ru-640.webp",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "image/webp",
+      "Content-Length": "28718",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:00 GMT",
+      "ETag": "\"702e-661959fe0c84a\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "sha256": "b96fcd8fe3b5d53c7ec6bbebcc498a90f72855cee770fc1befa5516364662d6c",
+    "bytes": 28718
+  },
+  {
+    "url": "https://pro-pokolenie.com/assets/life-ru-1200.webp",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "image/webp",
+      "Content-Length": "135490",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:04 GMT",
+      "ETag": "\"21142-66195a0183bcc\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "sha256": "a1e71a459afa592236889aab878787f48f953dc97feaceac22b6af114e77ad18",
+    "bytes": 135490
+  },
+  {
+    "url": "https://pro-pokolenie.com/assets/life-ru-640.webp",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "image/webp",
+      "Content-Length": "53852",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:03 GMT",
+      "ETag": "\"d25c-66195a006ea2f\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "sha256": "db6c557aa98e5a9c5d7a8ecd3c0a25b49b798155122acafcc1e3205e2a1dbe0d",
+    "bytes": 53852
+  },
+  {
+    "url": "https://pro-pokolenie.com/assets/logo-album-320.webp",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "image/webp",
+      "Content-Length": "34962",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:04 GMT",
+      "ETag": "\"8892-6619661403528\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "sha256": "77f5b06dca1289d82ab689c988f278d072f3285c17ebdce35c32f6bf58847ba8",
+    "bytes": 34962
+  },
+  {
+    "url": "https://pro-pokolenie.com/assets/support-ru-1200.webp",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "image/webp",
+      "Content-Length": "104848",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:02 GMT",
+      "ETag": "\"19990-66195a003216c\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "sha256": "c730cb109143b368fc4403189a54fba9ed51b92eff7bff44caa1ca9bbe4cad9b",
+    "bytes": 104848
+  },
+  {
+    "url": "https://pro-pokolenie.com/assets/support-ru-640.webp",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "image/webp",
+      "Content-Length": "42124",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:02 GMT",
+      "ETag": "\"a48c-661959ffa95b7\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "sha256": "43c06072b43015be874ddc92b14f488099888e05b3dcb5bedc124ff43bc3a0b6",
+    "bytes": 42124
+  },
+  {
+    "url": "https://pro-pokolenie.com/brand.css",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "text/css",
+      "Content-Length": "1289",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Sat, 31 Oct 2026 03:18:59 GMT",
+      "ETag": "\"509-65f1a5fb4be14\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "sha256": "57a5dba8fb8649b988d42f80a6c3090f608d3cde463b36177e2dfd7ce888d176",
+    "bytes": 1289
+  },
+  {
+    "url": "https://pro-pokolenie.com/style.css?v=20261201-acceptance",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "text/css",
+      "Content-Length": "9542",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:03:46 GMT",
+      "ETag": "\"2546-6619659005200\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "sha256": "cad2f843292f3840a08747456d52856f79bf35c009bd7f955d8855d6b8e2431f",
+    "bytes": 9542
+  },
+  {
+    "url": "https://pro-pokolenie.com/",
+    "ua": "Googlebot",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "19672",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:05 GMT",
+      "ETag": "\"4cd8-6619661495cfc\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "d497bef64c2a2db294e688cf385c99401e7229b796867424d9c8eedf395bc88a",
+    "bytes": 19672
+  },
+  {
+    "url": "https://pro-pokolenie.com/",
+    "ua": "Googlebot Smartphone",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "19672",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:05 GMT",
+      "ETag": "\"4cd8-6619661495cfc\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "d497bef64c2a2db294e688cf385c99401e7229b796867424d9c8eedf395bc88a",
+    "bytes": 19672
+  },
+  {
+    "url": "https://pro-pokolenie.com/",
+    "ua": "YandexBot",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "19672",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:05 GMT",
+      "ETag": "\"4cd8-6619661495cfc\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "d497bef64c2a2db294e688cf385c99401e7229b796867424d9c8eedf395bc88a",
+    "bytes": 19672
+  },
+  {
+    "url": "https://pro-pokolenie.com/",
+    "ua": "OAI-SearchBot",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:15 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "19672",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:05 GMT",
+      "ETag": "\"4cd8-6619661495cfc\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "d497bef64c2a2db294e688cf385c99401e7229b796867424d9c8eedf395bc88a",
+    "bytes": 19672
+  },
+  {
+    "url": "https://pro-pokolenie.com/",
+    "ua": "ChatGPT-User",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:16 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "19672",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:05 GMT",
+      "ETag": "\"4cd8-6619661495cfc\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "d497bef64c2a2db294e688cf385c99401e7229b796867424d9c8eedf395bc88a",
+    "bytes": 19672
+  },
+  {
+    "url": "https://pro-pokolenie.com/",
+    "ua": "GPTBot",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:16 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "19672",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:05 GMT",
+      "ETag": "\"4cd8-6619661495cfc\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "d497bef64c2a2db294e688cf385c99401e7229b796867424d9c8eedf395bc88a",
+    "bytes": 19672
+  },
+  {
+    "url": "https://pro-pokolenie.com/",
+    "ua": "bingbot",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:16 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Content-Length": "19672",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:05 GMT",
+      "ETag": "\"4cd8-6619661495cfc\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    },
+    "sha256": "d497bef64c2a2db294e688cf385c99401e7229b796867424d9c8eedf395bc88a",
+    "bytes": 19672
+  },
+  {
+    "url": "https://pro-pokolenie.com/",
+    "ua": "Acceptance audit",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 18:12:16 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 18:06:05 GMT",
+      "ETag": "W/\"4cd8-6619661495cfc\"",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Encoding": "gzip"
+    },
+    "sha256": "3ed8f187e23d2e74014384dca72fe7c94190271aad932e61dd8b7e5ebbb433e0",
+    "bytes": 5792
+  }
+]

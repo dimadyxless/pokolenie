@@ -1,0 +1,41 @@
+{
+  "logs": [
+    {
+      "path": "https://mc.yandex.ru/metrika/tag.js",
+      "status": 200,
+      "pageUrl": null
+    },
+    {
+      "path": "https://mc.yandex.ru/watch/114810770",
+      "status": 200,
+      "pageUrl": "https://pro-pokolenie.com/?utm_source=acceptance_retest"
+    }
+  ],
+  "forms": 0,
+  "selection": 1,
+  "selectionText": "Вы выбрали: постоянное проживание.",
+  "sizes": [
+    {
+      "width": 320,
+      "scrollWidth": 305,
+      "grid": "228.667px"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 375,
+      "grid": "298.667px"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 758,
+      "grid": "324.333px 324.333px"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1425,
+      "grid": "192.771px 192.771px 192.771px 221.677px"
+    }
+  ],
+  "formRequests": [],
+  "leadRequests": []
+}

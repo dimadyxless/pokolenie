@@ -15,10 +15,10 @@ dialog.addEventListener('click', event => {
   const r = dialog.getBoundingClientRect();
   if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();
 });
-document.querySelector('#stay-form').addEventListener('submit', event => {
-  event.preventDefault(); show('visit');
+document.querySelector('#stay-form button').addEventListener('click', () => {
+  show('visit');
   const placeholders = ['Срок проживания', 'Какая помощь нужна', 'Когда планируете'];
-  const values = [...new FormData(event.target).values()].filter(v => !placeholders.includes(v));
+  const values = [...document.querySelectorAll('#stay-form select')].map(field => field.value).filter(v => !placeholders.includes(v));
   if (values.length) {
     const p = document.createElement('p'); p.id = 'stay-selection';
     p.textContent = 'Вы выбрали: ' + values.join(', ').toLowerCase() + '.';

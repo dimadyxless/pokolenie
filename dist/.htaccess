@@ -3,6 +3,9 @@ Options -Indexes
 ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
 RewriteEngine On
+# Normalize repeated leading slashes without changing query parameters.
+RewriteCond %{THE_REQUEST} "\s/{2,}([^?\s]*)"
+RewriteRule ^ https://pro-pokolenie.com/%1 [R=301,L,NE]
 RewriteCond %{THE_REQUEST} \s/+index(?:\.html)?/?(?:[?\s]) [NC]
 RewriteRule ^index(?:\.html)?/?$ https://pro-pokolenie.com/ [R=301,L,NE,NC]
 </IfModule>
@@ -17,9 +20,9 @@ Header set Cache-Control "public, max-age=0, must-revalidate"
 <FilesMatch "\.(css|js|webp|png|woff2?|ttf)$">
 Header set Cache-Control "public, max-age=604800"
 </FilesMatch>
-<Files "404.html">
+<FilesMatch "^(404|google074af20ceaef0a2c|yandex_0ba02dbc3b8caf75)\.html$">
 Header always set X-Robots-Tag "noindex"
-</Files>
+</FilesMatch>
 </IfModule>
 <IfModule mod_deflate.c>
 AddOutputFilterByType DEFLATE text/html text/css application/javascript application/xml text/xml text/plain
