@@ -1,0 +1,15 @@
+{
+  "url": "https://pro-pokolenie.com/",
+  "time": "2026-12-01T18:26:23.417Z",
+  "overflow": false,
+  "violations": [],
+  "styles": 1,
+  "stylesheetLinks": 0,
+  "canonical": 1,
+  "jsonld": 1,
+  "hero": "https://pro-pokolenie.com/assets/hero-ru-640.avif",
+  "resources": [
+    "https://pro-pokolenie.com/assets/hero-ru-640.avif",
+    "https://pro-pokolenie.com/assets/fonts/Sinistre-Regular.woff2"
+  ]
+}

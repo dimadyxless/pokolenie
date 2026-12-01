@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-12-01T23:29:07.135890+05:00",
+  "results": [
+    {
+      "url": "https://pro-pokolenie.com/",
+      "status": 200,
+      "contentType": "text/html; charset=utf8",
+      "cache": "public, max-age=0, must-revalidate",
+      "sameAsSource": true,
+      "bytes": 31910,
+      "sha256": "b6ebae45ab6c6fb45dd0ef2dd2e057addde17664388f4c88809a0a7abe9c3c16"
+    },
+    {
+      "url": "https://pro-pokolenie.com/style.css",
+      "status": 200,
+      "contentType": "text/css",
+      "cache": "public, max-age=604800",
+      "sameAsSource": true,
+      "bytes": 10608,
+      "sha256": "c315c6927a2db4531157652135536f0b0af406349141ef0b6a7d3875b5c65e52"
+    },
+    {
+      "url": "https://pro-pokolenie.com/app.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "cache": "public, max-age=604800",
+      "sameAsSource": true,
+      "bytes": 2259,
+      "sha256": "4a5d72a0e8c23d652430fc9f63f2e318c203e48f35ac2f04aca701d3754b0a2b"
+    },
+    {
+      "url": "https://pro-pokolenie.com/analytics.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "cache": "public, max-age=604800",
+      "sameAsSource": true,
+      "bytes": 666,
+      "sha256": "bc902d749acbe6765a42720d19c1bf8b57ed2cac28a2e0c72da39be72c7fd6aa"
+    },
+    {
+      "url": "https://pro-pokolenie.com/robots.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf8",
+      "cache": "public, max-age=0, must-revalidate",
+      "sameAsSource": true,
+      "bytes": 144,
+      "sha256": "0d1958a2838d3f8b7716eefc421b25fed15659c3cb3f8657d4e100a334f2dd8e"
+    },
+    {
+      "url": "https://pro-pokolenie.com/sitemap.xml",
+      "status": 200,
+      "contentType": "application/xml",
+      "cache": "public, max-age=0, must-revalidate",
+      "sameAsSource": true,
+      "bytes": 188,
+      "sha256": "b73733abdb850cad9ecb654b7f07999b3e3af67a1abe0f8f2bc6d4c6c394e8e0"
+    },
+    {
+      "url": "https://pro-pokolenie.com/assets/fonts/Sinistre-Regular.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "cache": "public, max-age=604800",
+      "sameAsSource": true,
+      "bytes": 66340,
+      "sha256": "91aa080581fa600389f2d3d55d7de317c7758a48caf019652716dfe97b98a5f8"
+    },
+    {
+      "url": "https://pro-pokolenie.com/assets/hero-ru-640.avif",
+      "status": 200,
+      "contentType": "image/avif",
+      "cache": "public, max-age=604800",
+      "sameAsSource": true,
+      "bytes": 21105,
+      "sha256": "7ed2b75f2bce19601f29d4d51906a4c064f4ebb9c5a9c2a791cdf410151c599d"
+    },
+    {
+      "url": "https://pro-pokolenie.com/assets/hero-ru-960.avif",
+      "status": 200,
+      "contentType": "image/avif",
+      "cache": "public, max-age=604800",
+      "sameAsSource": true,
+      "bytes": 42064,
+      "sha256": "2ead505ede9cf7de8eda04653b093d9c394bd19a9d57f5e39e37feae06c11794"
+    },
+    {
+      "url": "https://pro-pokolenie.com/assets/hero-ru-1200.avif",
+      "status": 200,
+      "contentType": "image/avif",
+      "cache": "public, max-age=604800",
+      "sameAsSource": true,
+      "bytes": 62495,
+      "sha256": "51336213bb1d7a47f4b065dad6c32c97e73dafecb0cd968ea93e2d150ab35add"
+    }
+  ]
+}

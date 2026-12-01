@@ -1,0 +1,48 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "inner": 320,
+      "scrollWidth": 305,
+      "violations": []
+    },
+    {
+      "width": 390,
+      "inner": 390,
+      "scrollWidth": 375,
+      "violations": []
+    },
+    {
+      "width": 768,
+      "inner": 768,
+      "scrollWidth": 758,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "inner": 1440,
+      "scrollWidth": 1425,
+      "violations": []
+    }
+  ],
+  "menu": "true",
+  "dialog": "×\nПАНСИОНАТ «ПОКОЛЕНИЕ»\nПознакомимся без спешки\n\nВо время знакомства можно обсудить условия проживания, необходимую помощь и привычки вашего близкого.\n\nЗапись станет доступна после добавления подтверждённых контактов пансионата. Сейчас заявка не отправляется.\n\nПОНЯТНО",
+  "resources": [
+    {
+      "url": "https://pro-pokolenie.com/assets/hero-ru-1200.avif",
+      "bytes": 62795
+    },
+    {
+      "url": "https://pro-pokolenie.com/assets/fonts/Sinistre-Regular.woff2",
+      "bytes": 66695
+    },
+    {
+      "url": "https://pro-pokolenie.com/assets/hero-ru-640.avif",
+      "bytes": 21405
+    },
+    {
+      "url": "https://pro-pokolenie.com/assets/hero-ru-960.avif",
+      "bytes": 42364
+    }
+  ]
+}

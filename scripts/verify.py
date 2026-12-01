@@ -18,6 +18,8 @@ subprocess.run([sys.executable,str(root/'scripts/build.py')],check=True)
 first=hashes(root/'docs');subprocess.run([sys.executable,str(root/'scripts/build.py')],check=True)
 assert first==hashes(root/'docs') and source==hashes(root/'dist'),'Build is not deterministic'
 html=(root/'dist/index.html').read_text(encoding='utf-8');p=Page();p.feed(html)
+assert sum(t=='style' and a.get('id')=='site-styles' for t,a in p.tags)==1
+assert not any(t=='link' and a.get('rel')=='stylesheet' for t,a in p.tags)
 assert sum(t=='h1' for t,a in p.tags)==1
 assert [a['href'] for t,a in p.tags if t=='link' and a.get('rel')=='canonical']==['https://pro-pokolenie.com/']
 assert not any(t=='form' for t,a in p.tags), 'Local preference selector must not generate form goals'

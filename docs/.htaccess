@@ -17,7 +17,7 @@ Header always set X-Content-Type-Options "nosniff"
 <FilesMatch "\.(html|xml|txt)$">
 Header set Cache-Control "public, max-age=0, must-revalidate"
 </FilesMatch>
-<FilesMatch "\.(css|js|webp|png|woff2?|ttf)$">
+<FilesMatch "\.(css|js|webp|avif|png|woff2?|ttf)$">
 Header set Cache-Control "public, max-age=604800"
 </FilesMatch>
 <FilesMatch "^(404|google074af20ceaef0a2c|yandex_0ba02dbc3b8caf75)\.html$">
