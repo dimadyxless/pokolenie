@@ -32,3 +32,11 @@ menu.addEventListener('click', () => menu.setAttribute('aria-expanded', String(n
 nav.querySelectorAll('a,button').forEach(item => item.addEventListener('click', closeMenu));
 document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+// A telephone click is an intention to call, never a confirmed lead.
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="tel:"]');
+  if (link && location.hostname === 'pro-pokolenie.com' && typeof window.ym === 'function') {
+    window.ym(114810770, 'reachGoal', 'phone_click');
+  }
+});
