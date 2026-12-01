@@ -1,0 +1,377 @@
+[
+  {
+    "path": "/",
+    "ua": "Mozilla/5.0",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:14:22 GMT",
+      "ETag": "W/\"4a76-66195a85d4966\"",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 5556
+  },
+  {
+    "path": "/robots.txt",
+    "ua": "Mozilla/5.0",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/plain; charset=utf8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:04 GMT",
+      "ETag": "W/\"90-66195a020000f\"",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 147
+  },
+  {
+    "path": "/sitemap.xml",
+    "ua": "Mozilla/5.0",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "application/xml",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:04 GMT",
+      "ETag": "W/\"bc-66195a02007e0\"",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 172
+  },
+  {
+    "path": "/index",
+    "ua": "Mozilla/5.0",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Content-Length": "372",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "bytes": 372
+  },
+  {
+    "path": "/index.html",
+    "ua": "Mozilla/5.0",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Content-Length": "372",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "bytes": 372
+  },
+  {
+    "path": "/index/",
+    "ua": "Mozilla/5.0",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Content-Length": "372",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "bytes": 372
+  },
+  {
+    "path": "/INDEX.HTML",
+    "ua": "Mozilla/5.0",
+    "status": 301,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Content-Length": "372",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Location": "https://pro-pokolenie.com/"
+    },
+    "bytes": 372
+  },
+  {
+    "path": "/missing-seo-check-20261201",
+    "ua": "Mozilla/5.0",
+    "status": 404,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "X-Robots-Tag": "noindex",
+      "Last-Modified": "Tue, 01 Dec 2026 17:13:03 GMT",
+      "ETag": "W/\"289-66195a39a8e8d\"",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 463
+  },
+  {
+    "path": "/404.html",
+    "ua": "Mozilla/5.0",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "X-Robots-Tag": "noindex",
+      "Last-Modified": "Tue, 01 Dec 2026 17:13:03 GMT",
+      "ETag": "W/\"289-66195a39a8e8d\"",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 463
+  },
+  {
+    "path": "/?utm_source=seo-check",
+    "ua": "Mozilla/5.0",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:14:22 GMT",
+      "ETag": "W/\"4a76-66195a85d4966\"",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 5556
+  },
+  {
+    "path": "/.htaccess",
+    "ua": "Mozilla/5.0",
+    "status": 403,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 282
+  },
+  {
+    "path": "/.env",
+    "ua": "Mozilla/5.0",
+    "status": 403,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 282
+  },
+  {
+    "path": "/pokolenie-netangels.zip",
+    "ua": "Mozilla/5.0",
+    "status": 403,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/html; charset=iso-8859-1",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 282
+  },
+  {
+    "path": "/assets/hero-ru-1200.webp",
+    "ua": "Mozilla/5.0",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "image/webp",
+      "Content-Length": "89784",
+      "Connection": "close",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:01 GMT",
+      "ETag": "\"15eb8-661959fe82704\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=604800"
+    },
+    "bytes": 89784
+  },
+  {
+    "path": "/style.css?v=20261201-seo",
+    "ua": "Mozilla/5.0",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/css",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:12:04 GMT",
+      "ETag": "W/\"2528-66195a01ffc25\"",
+      "Cache-Control": "public, max-age=604800",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 3184
+  },
+  {
+    "path": "/app.js?v=20261201-seo",
+    "ua": "Mozilla/5.0",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/javascript",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:11:59 GMT",
+      "ETag": "W/\"8a2-661959fd2ca39\"",
+      "Cache-Control": "public, max-age=604800",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 979
+  },
+  {
+    "path": "/",
+    "ua": "Googlebot",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:52 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:14:22 GMT",
+      "ETag": "W/\"4a76-66195a85d4966\"",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 5556
+  },
+  {
+    "path": "/",
+    "ua": "YandexBot",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:53 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:14:22 GMT",
+      "ETag": "W/\"4a76-66195a85d4966\"",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 5556
+  },
+  {
+    "path": "/",
+    "ua": "OAI-SearchBot",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:53 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:14:22 GMT",
+      "ETag": "W/\"4a76-66195a85d4966\"",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 5556
+  },
+  {
+    "path": "/",
+    "ua": "GPTBot",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:53 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:14:22 GMT",
+      "ETag": "W/\"4a76-66195a85d4966\"",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 5556
+  },
+  {
+    "path": "/",
+    "ua": "ChatGPT-User",
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Tue, 01 Dec 2026 17:15:53 GMT",
+      "Content-Type": "text/html; charset=utf8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "close",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Last-Modified": "Tue, 01 Dec 2026 17:14:22 GMT",
+      "ETag": "W/\"4a76-66195a85d4966\"",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Encoding": "gzip"
+    },
+    "bytes": 5556
+  }
+]

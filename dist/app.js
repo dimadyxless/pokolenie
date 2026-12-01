@@ -1,16 +1,34 @@
-const dialog=document.querySelector('#info-dialog');
-const content={
-about:['Опыт, который помогает заботиться','<p>«Поколение» создаётся как новый дом для пожилых людей. У руководства и сотрудников уже есть большой опыт в этой сфере.</p><p>Для нас хороший уход начинается со знакомства: что человек любит, к чему привык, где справляется сам и в чём нужна помощь. Эти детали обсуждаем с семьёй.</p>'],
-care:['Помощь в повседневной жизни','<p>Уход может включать помощь с одеванием, личной гигиеной, приёмом пищи и передвижением. Нужный объём поддержки обсуждается индивидуально.</p><p>Пансионат не оказывает медицинские услуги, не проводит лечение, диагностику или медицинскую реабилитацию.</p>'],
-day:['День в своём ритме','<p>Утром можно спокойно собраться и позавтракать. Днём остаётся время для общения, отдыха и любимых занятий. Вечером приятно выпить чай и поговорить с близкими.</p><p>Распорядок и необходимую помощь обсуждаем с учётом привычек человека.</p>'],
-life:['Чтобы чувствовать себя дома','<p>Не нужно каждый день быть занятым. Можно почитать, поговорить с соседями или отдохнуть в тишине. Нам важно уважать личное пространство и привычный ритм.</p><p>На знакомстве расскажем об условиях проживания и обсудим, что поможет вашему близкому освоиться.</p>'],
-jobs:['Забота начинается с команды','<p>Нам близки люди, которые умеют слушать, терпеливо помогают и уважают достоинство пожилого человека.</p><p>Информация об открытых вакансиях и контакты для резюме появятся здесь после подтверждения руководством.</p>'],
-contact:['Будем рады знакомству','<p>Пансионат готовится к открытию. Телефон, адрес и способы связи появятся здесь после подтверждения руководством.</p><p>Пока можно ознакомиться с нашим подходом, вариантами ухода и ответами на частые вопросы.</p>'],
-visit:['Познакомимся без спешки','<p>Во время знакомства можно обсудить условия проживания, необходимую помощь и привычки вашего близкого.</p><p>Запись станет доступна после добавления подтверждённых контактов пансионата. Сейчас заявка не отправляется.</p>'],
-terms:['Условия проживания','<p>Срок проживания, стоимость и объём повседневной помощи согласовываются с семьёй до заселения и фиксируются в договоре.</p><p>Пансионат предоставляет проживание и уход. Медицинские услуги не оказываются. Точные условия и документы будут доступны после подтверждения руководством.</p>'],
-privacy:['Конфиденциальность','<p>На этой версии сайта нет отправки заявок и сбора контактных данных. Выбранные параметры проживания не сохраняются и не отправляются на сервер.</p><p>Перед подключением формы связи здесь будет размещена политика обработки персональных данных с реквизитами оператора.</p>']};
-function show(key){const item=content[key];document.querySelector('#dialog-title').textContent=item[0];document.querySelector('#dialog-body').innerHTML=item[1];dialog.showModal()}
-document.querySelectorAll('[data-modal]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.modal)));
-document.querySelectorAll('.close,.dialog-done').forEach(b=>b.addEventListener('click',()=>dialog.close()));dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});
-document.querySelector('#stay-form').addEventListener('submit',e=>{e.preventDefault();show('visit');const p=document.createElement('p');const values=[...new FormData(e.target).values()].filter(v=>!['Срок проживания','Какая помощь нужна','Когда планируете'].includes(v));if(values.length){p.textContent='Вы выбрали: '+values.join(', ').toLowerCase()+'.';document.querySelector('#dialog-body').prepend(p)}});
-const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#mainnav');menu.addEventListener('click',()=>{const isOpen=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(isOpen))});nav.querySelectorAll('a,button').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));document.querySelector('#year').textContent=new Date().getFullYear();
+const dialog = document.querySelector('#info-dialog');
+const panels = [...dialog.querySelectorAll('[data-panel]')];
+function show(key) {
+  const panel = panels.find(item => item.dataset.panel === key);
+  if (!panel) return;
+  document.querySelector('#stay-selection')?.remove();
+  panels.forEach(item => { item.hidden = item !== panel; });
+  document.querySelector('#dialog-title').textContent = panel.dataset.title;
+  if (!dialog.open) dialog.showModal();
+}
+document.querySelectorAll('[data-modal]').forEach(button => button.addEventListener('click', () => show(button.dataset.modal)));
+document.querySelectorAll('.close,.dialog-done').forEach(button => button.addEventListener('click', () => dialog.close()));
+dialog.addEventListener('click', event => {
+  if (event.target !== dialog) return;
+  const r = dialog.getBoundingClientRect();
+  if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();
+});
+document.querySelector('#stay-form').addEventListener('submit', event => {
+  event.preventDefault(); show('visit');
+  const placeholders = ['Срок проживания', 'Какая помощь нужна', 'Когда планируете'];
+  const values = [...new FormData(event.target).values()].filter(v => !placeholders.includes(v));
+  if (values.length) {
+    const p = document.createElement('p'); p.id = 'stay-selection';
+    p.textContent = 'Вы выбрали: ' + values.join(', ').toLowerCase() + '.';
+    document.querySelector('[data-panel="visit"]').prepend(p);
+  }
+  // Local selector only: never emit lead_success without a server-confirmed lead.
+});
+const menu = document.querySelector('.menu-toggle'), nav = document.querySelector('#mainnav');
+function closeMenu() { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); }
+menu.addEventListener('click', () => menu.setAttribute('aria-expanded', String(nav.classList.toggle('open'))));
+nav.querySelectorAll('a,button').forEach(item => item.addEventListener('click', closeMenu));
+document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
+document.querySelector('#year').textContent = new Date().getFullYear();
