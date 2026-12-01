@@ -71,3 +71,7 @@
 - NetAngels: https://www.netangels.ru/support/cloud-hosting/react-on-hosting/ и https://www.netangels.ru/support/cloud-hosting/node/ . Сохранена статическая архитектура.
 
 Полная построчная сверка 142 пунктов и абзацев исходного файла: `Сверка-всех-пунктов.md`. Не все пункты завершены: зависимые от фактических данных намеренно оставлены открытыми.
+
+## Итоговая проверка публикации
+
+Повторная публикация того же dist через штатный SSH/SFTP-процесс завершена; verify.py --live повторно прошёл после неё. На https://dimadyxless.github.io/pokolenie/ после GitHub Pages deployment проверены noindex,follow и canonical на https://pro-pokolenie.com/. Это техническое исключение дубля из поиска, не закрытый staging. Изменения сохранены в GitHub dimadyxless/pokolenie, main.
