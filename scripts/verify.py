@@ -22,8 +22,13 @@ assert sum(t=='style' and a.get('id')=='site-styles' for t,a in p.tags)==1
 assert not any(t=='link' and a.get('rel')=='stylesheet' for t,a in p.tags)
 assert sum(t=='h1' for t,a in p.tags)==1
 assert [a['href'] for t,a in p.tags if t=='link' and a.get('rel')=='canonical']==['https://pro-pokolenie.com/']
-assert not any(t=='form' for t,a in p.tags), 'Local preference selector must not generate form goals'
-assert any(a.get('id')=='stay-form' and a.get('role')=='group' for t,a in p.tags)
+assert not any(t=='form' for t,a in p.tags), 'The phone-only site must not pretend to submit leads'
+assert not any(a.get('id')=='stay-form' for t,a in p.tags), 'The approved design removes the simulated picker'
+assert any(t=='nav' and a.get('id')=='navigation' for t,a in p.tags)
+assert any(t=='dialog' and a.get('id')=='info-dialog' for t,a in p.tags)
+assert 'Отдельный визуальный макет' not in html and 'concept.css' not in html
+assert all(a.get('href')=='tel:+79122129889' for t,a in p.tags if t=='a' and a.get('href','').startswith('tel:'))
+assert any(t=='script' and a.get('src','').startswith('analytics.js') for t,a in p.tags)
 assert len(p.json)==1 and len(json.loads(p.json[0])['@graph'])==3
 ids={a['id'] for t,a in p.tags if 'id' in a}
 for t,a in p.tags:
