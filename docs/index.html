@@ -195,7 +195,10 @@
 
 [hidden]{display:none!important}.anchor-target{display:block;height:0;scroll-margin-top:100px}dialog .dialog-done{margin-top:8px}
 
-/* Approved album emblem; component styles and local Golos Text are in style.css. */
+/* Preserve the approved artwork; enlarge only the album emblem. */
+.brand img{width:82px;height:64px;flex-shrink:0}
+@media(max-width:620px){.brand img{width:64px;height:50px}}
+@media(max-width:350px){.brand img{width:56px;height:44px}}
 </style></head><body>
 <a class="skip" href="#content">Перейти к содержимому</a>
 <header class="header"><div class="wrap header-row"><a aria-label="Поколение — на главную" class="brand" href="#home"><img alt="" height="249" src="assets/logo-album-320.webp" width="320"/><span>Поколение<span class="brand-sub">Пансионат с заботой</span></span></a><nav aria-label="Основная навигация" id="navigation"><a href="#care">Наша забота</a><a href="#terms">Условия</a><a href="#visit">Знакомство</a><a href="#questions">Вопросы</a></nav><a class="header-call" href="tel:+79122129889"><svg aria-hidden="true"><use href="#phone"></use></svg><span>+7 (912) 212-98-89</span></a><button aria-controls="navigation" aria-expanded="false" aria-label="Открыть меню" class="menu"><svg aria-hidden="true"><use href="#menu"></use></svg></button></div></header>

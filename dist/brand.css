@@ -1,1 +1,4 @@
-/* Approved album emblem; component styles and local Golos Text are in style.css. */
+/* Preserve the approved artwork; enlarge only the album emblem. */
+.brand img{width:82px;height:64px;flex-shrink:0}
+@media(max-width:620px){.brand img{width:64px;height:50px}}
+@media(max-width:350px){.brand img{width:56px;height:44px}}
