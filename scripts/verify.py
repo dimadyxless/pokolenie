@@ -52,7 +52,9 @@ for item in pages:
     assert any(t == 'dialog' and a.get('id') == 'info-dialog' for t, a in p.tags), filename
     assert all(a['href'] == 'tel:+79122129889' for t, a in p.tags if t == 'a' and a.get('href', '').startswith('tel:')), filename
     assert any(t == 'script' and a.get('src', '').startswith('analytics.js') for t, a in p.tags), filename
-    assert any(t == 'script' and a.get('src') == 'app-20261207-multipage.js' for t, a in p.tags), filename
+    assert any(t == 'script' and a.get('src') == 'app-20261207-phone.js' for t, a in p.tags), filename
+    phone_places = {'header', 'hero', 'aside', 'content', 'contacts', 'bottom'}
+    assert all(a.get('data-phone-placement') in phone_places for t, a in p.tags if t == 'a' and a.get('href', '').startswith('tel:')), filename
     assert len(p.json) == 1
     graph = json.loads(p.json[0])['@graph']
     assert len(graph) == (3 if filename == 'index.html' else 4), filename
