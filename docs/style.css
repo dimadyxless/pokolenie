@@ -193,3 +193,7 @@
 .hero-bottom .illustration{background:#eff3f3f2;color:#486977;padding:3px 7px;border-radius:3px}
 
 [hidden]{display:none!important}.anchor-target{display:block;height:0;scroll-margin-top:100px}dialog .dialog-done{margin-top:8px}
+
+/* Expand the icon's hit area to the left without moving the approved artwork. */
+@media(max-width:1150px){.header-call{position:relative}.header-call::before{content:"";position:absolute;top:0;right:0;width:44px;height:100%}}
+dialog h2{overflow-wrap:anywhere}
