@@ -1,27 +1,30 @@
-"""Deterministic copy build. dist is source; docs is GitHub Pages mirror."""
+"""Deterministic static build: dist is source, docs is a noindex mirror."""
 from pathlib import Path
-import shutil
+import json
 import re
-root=Path(__file__).resolve().parents[1]
-# This small static page embeds its CSS to avoid render-blocking round trips.
-# CSS files remain the editable source; replace one generated block each build.
-page=root/'dist/index.html'
-html=page.read_text(encoding='utf-8')
-css='\n'.join((root/'dist'/name).read_text(encoding='utf-8') for name in ['style.css','brand.css'])
-block='<style id="site-styles">'+css+'</style>'
-if '<style id="site-styles">' in html:
-    html=re.sub(r'<style id="site-styles">.*?</style>',lambda _:block,html,flags=re.S)
-else:
-    html=re.sub(r'<link\b(?=[^>]*href="(?:style|brand)\.css[^\"]*")[^>]*>', '', html)
-    html=html.replace('</head>',block+'</head>')
-page.write_text(html,encoding='utf-8')
-for source in (root/'dist').rglob('*'):
+import shutil
+
+root = Path(__file__).resolve().parents[1]
+config = json.loads((root / 'config/pages.json').read_text(encoding='utf-8'))
+css = (root / 'dist' / config['stylesheet']).read_text(encoding='utf-8')
+block = '<style id="site-styles">' + css + '</style>'
+for item in config['pages']:
+    page = root / 'dist' / item['file']
+    html = page.read_text(encoding='utf-8')
+    html = re.sub(r'<link\b(?=[^>]*rel="stylesheet")[^>]*>', '', html)
+    if '<style id="site-styles">' in html:
+        html = re.sub(r'<style id="site-styles">.*?</style>', lambda _: block, html, flags=re.S)
+    else:
+        html = html.replace('</head>', block + '</head>')
+    page.write_text(html, encoding='utf-8')
+
+for source in (root / 'dist').rglob('*'):
     if source.is_file():
-        target=root/'docs'/source.relative_to(root/'dist')
-        target.parent.mkdir(parents=True,exist_ok=True)
-        shutil.copy2(source,target)
-print('CSS synchronized into one style block; dist -> docs copied')
-# Legacy GitHub Pages copy must not compete with the production domain.
-page=root/'docs/index.html'
-html=page.read_text(encoding='utf-8').replace('content="index,follow,max-image-preview:large"','content="noindex,follow"')
-page.write_text(html,encoding='utf-8')
+        target = root / 'docs' / source.relative_to(root / 'dist')
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target)
+for item in config['pages']:
+    page = root / 'docs' / item['file']
+    html = page.read_text(encoding='utf-8').replace('content="index,follow,max-image-preview:large"', 'content="noindex,follow"')
+    page.write_text(html, encoding='utf-8')
+print('CSS synchronized into all 7 pages; dist -> docs copied; mirror pages noindex')
